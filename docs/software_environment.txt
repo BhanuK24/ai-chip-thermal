@@ -1,0 +1,36 @@
+HotSpot repository:
+https://github.com/uvahotspot/HotSpot.git
+HotSpot commit:
+f18831e48cef5d62580585cca0d7fab6c71bc3cc
+Build command:
+make SUPERLU=1
+Compiler:
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Python:
+Python 3.14.4
+Operating system:
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+Linked libraries:
+	linux-vdso.so.1 (0x00007d36793b5000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x00007d367921c000)
+	libsuperlu.so.7 => /usr/lib/x86_64-linux-gnu/libsuperlu.so.7 (0x00007d36791a7000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x00007d3678e00000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007d36793b7000)
+	libblas.so.3 => /usr/lib/x86_64-linux-gnu/libblas.so.3 (0x00007d36790f2000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007d36790c4000)
