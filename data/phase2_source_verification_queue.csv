@@ -1,65 +1,65 @@
 record,value,units,source_id,location,verified_by_researcher,notes
-published_processor_side,20.8,mm,HAN,p.3 Fig.2 / Section II,no,"Processor-processor case, not processor-memory case"
-published_processor_power,130,W,HAN,p.4 Section III,no,Per hypothetical processor; power map normalized to TDP
-mfit_chiplet_area,2.25,mm^2,MFIT,V-A.1,no,
-mfit_3d_chiplet_power,1.2,W,MFIT,Table V,no,
-active_tiers,2,count,HAN,Section II processor-processor case,no,"Generic two-tier design; design approved Dec 3, not equivalent to checking source values"
-footprint_side,20.8,mm,HAN,p.3 Fig.2,no,"Use source processor dimension as simplified active-stack footprint; design approved Dec 3, not equivalent to checking source values"
-full_modeled_power,260,W,HAN,p.4 processor power; 2x130,no,"Nominal 260 W; +/-20% workload sensitivity separate from H/L redistribution; design approved Dec 3, not equivalent to checking source values"
-channel_count,31,count,HAN,p.3 Section II processor-processor,no,Embedded interposer below lower active tier; same source footprint; researcher approved assumption 2026-12-03; source verification separate
-channel_width,325,um,HAN,p.3 Section II processor-processor,no,64-cell grid gives 325 um nominal pitch; verify channel/wall geometry and refine without changing physical widths; researcher approved assumption 2026-12-03; source verification separate
-channel_height,100,um,HAN,p.3 Section II processor-processor,no,Sensitivity range assumed; researcher approved assumption 2026-12-03; source verification separate
-pump_supply_pressure,20000,Pa,HAN,p.3 Section II processor-processor,no,"200 mbar=20 kPa; pressure sensitivity assumed, not required pump rating; researcher approved assumption 2026-12-03; source verification separate"
-reference_flow,53.5,mL/min,HAN,p.3 Section II processor-processor,no,Compare predicted flow; do not impose independently of pressure
-silicon_k,130,W/(m K),HS,example.materials,no,Range assumed; not measured target material; researcher approved assumption 2026-12-03; source verification separate
-silicon_cv,1630300,J/(m^3 K),HS,example.materials,no,Range assumed; not needed for steady state but solver input; researcher approved assumption 2026-12-03; source verification separate
-water_k,0.6069,W/(m K),HS,example.materials,no,Range assumed; researcher approved assumption 2026-12-03; source verification separate
-water_cv,4172638,J/(m^3 K),HS,example.materials,no,Range assumed; researcher approved assumption 2026-12-03; source verification separate
-water_viscosity,0.000889,Pa s,HS,example.materials,no,Range assumed; researcher approved assumption 2026-12-03; source verification separate
-channel_htc,19626,W/(m^2 K),NU,Rectangular laminar duct constant-wall-heat-flux polynomial; ht.conv_internal.Nu_laminar_rectangular_Shan_London,no,"Constant heat flux correlation; uniform HTC approximation; test thermal entrance, flow and single-phase validity; researcher approved assumption 2026-12-03; source verification separate"
-compute_hotspot_limit,100,degC,AMD,Static information MI300X/MI350X slowdown examples,no,"Generic compute-only engineering threshold, not product specification; 90–100 sensitivity; design approved Dec 3, not equivalent to checking source values"
-coolant_inlet,25,degC,HS,example.config,no,Same coolant reference for both methods; not measured target; researcher approved assumption 2026-12-03; source verification separate
-active_silicon_thickness,150,um,HS4,"ev6_3D.lcf layers 0,2,4",no,Use example thickness for generic tier; not measured; researcher approved assumption 2026-12-03; source verification separate
-bonding_thickness,20,um,HS4,"ev6_3D.lcf layers 1,3",no,Homogeneous effective bond instead of individual TSVs; researcher approved assumption 2026-12-03; source verification separate
-bonding_k,4,W/(m K),HS4,ev6_3D.lcf resistivity 0.25 m K/W,no,Inverse resistivity; not actual hybrid bond data; researcher approved assumption 2026-12-03; source verification separate
-lid_geometry_material,copper,material,HS,example.config spreader commented k=400,no,"Copper effective spreader; C2 retains passive layers, suppresses top heat removal; researcher approved assumption 2026-12-03; source verification separate"
-cold_plate_boundary_R,0.05,K/W,BOYD,p.4 graph approx 0.023–0.031 K/W for vendor plate,no,"Independent scenario for external boundary; different footprint and resistance definition, not direct transfer; verify HotSpot boundary mapping; researcher approved assumption 2026-12-03; source verification separate"
-validation_reference_rise,54.7,K,IBM,p.9 Fig.21 / conclusion; abstract,no,"Projected realistic pin-fin stack simulation, not measured ground truth; excluded from experimental validation targets."
-bonding_cv,4000000,J/(m^3 K),HS4,"ev6_3D.lcf layers 1,3",no,Transient property needed as input; steady-state independent; researcher approved assumption 2026-12-03; source verification separate
-spreader_k,400,W/(m K),HS,example.config commented k_spreader,no,Copper proxy; researcher approved assumption 2026-12-03; source verification separate
-spreader_cv,3550000,J/(m^3 K),HS,example.config commented p_spreader,no,Copper proxy; researcher approved assumption 2026-12-03; source verification separate
-spreader_thickness,1000,um,HS,example.config t_spreader,no,Use same 20.8 mm footprint as stack; implement exactly once; researcher approved assumption 2026-12-03; source verification separate
-top_TIM_thickness,20,um,HS,example.config t_interface,no,Do not double count LCF interface and built-in interface; researcher approved assumption 2026-12-03; source verification separate
-top_TIM_k,4,W/(m K),HS,example.config k_interface,no,Effective TIM; researcher approved assumption 2026-12-03; source verification separate
-top_TIM_cv,4000000,J/(m^3 K),HS,example.config p_interface,no,Solver input; researcher approved assumption 2026-12-03; source verification separate
-cold_plate_reference_flow,2,L/min,BOYD,p.4 graph,no,Context only; not explicit flow solver input; boundary R sweep independent; researcher approved assumption 2026-12-03; source verification separate
-facility_retrofit_context,2000000,USD/MW,STL,May 28 2026 press release,no,Context only; not chip-package cost; do not multiply by chip watts to claim fabrication cost.
-IBM:footprint_side,10,mm,IBM,p.2 Table 1,no,
-IBM:active_tiers,3,count,IBM,p.2 Section 2,no,
-IBM:fluid_cavities,4,count,IBM,p.2 Section 2; p.3 Fig.6,no,
-IBM:channel_pitch,100,um,IBM,p.2 Table 1,no,
-IBM:channel_height,101,um,IBM,p.5 Table 2,no,
-IBM:channel_wall_width,46,um,IBM,p.5 Table 2,no,
-IBM:channel_width,54,um,IBM,p.2 Table 1; p.5 Table 2,no,pitch minus measured wall width; ideal periodic cells
-IBM:silicon_slab_thickness,425,um,IBM,p.4 text; p.3 Fig.6,no,
-IBM:polyimide_nominal_thickness,4,um,IBM,p.3 Section 3; p.7 text,no,
-IBM:polyimide_bondline_actual_thickness,3.2,um,IBM,p.7 text,no,local bond line; not entire layer
-IBM:polyimide_k,0.2,W/(m K),IBM,p.7 text,no,
-IBM:heater_width,2,mm,IBM,p.3 text,no,
-IBM:heater_length,5,mm,IBM,p.3 text,no,
-IBM:heater_spacing,0.42,mm,IBM,p.3 text,no,
-IBM:heater_power,12,W,IBM,p.6 Section 5,no,
-IBM:inlet_temperature,20,degC,IBM,p.6 Section 5,no,
-IBM:pressure_drop,100000,Pa,IBM,p.6 Section 5,no,
-IBM:active_heaters_figure20,4,count,IBM,p.8 Fig.20 and caption,no,
-IBM:total_applied_power_figure20,48,W,IBM,p.6 Section 5; p.8 Fig.20,no,4 x 12 W; lead losses discussed p.7
-IBM:channel_porosity,0.54,fraction,IBM,p.5 Table 2,no,
-IBM:projected_Rconv,18.76,K mm^2/W,IBM,p.5 Table 2,no,"projected area resistance, not direct wall HTC"
-IBM:projected_Rcond,7.3,K mm^2/W,IBM,p.5 Table 2,no,
-IBM:lead_wire_loss,3.7,percent,IBM,p.7 text,no,do not tune to match measured points
-IBM:heater_probe_gap,200,um,IBM,p.7 text,no,
-IBM:projected_product_peak_rise,54.7,K,IBM,p.9 Fig.21 and conclusion,no,"not experimental target; pin-fin, 390 W"
-IBM:top_HS1,7.3,K,IBM,p.8 Figure 20 blue filled square (2-port CH),no,"Approximate reading, not exact tabulated data"
-IBM:top_HS2,9.7,K,IBM,p.8 Figure 20 blue filled square (2-port CH),no,"Approximate reading, not exact tabulated data"
-IBM:top_HS3,11.6,K,IBM,p.8 Figure 20 blue filled square (2-port CH),no,"Approximate reading, not exact tabulated data"
-IBM:top_HS4,12.8,K,IBM,p.8 Figure 20 blue filled square (2-port CH),no,"Approximate reading, not exact tabulated data"
+published_processor_side,20.8,mm,HAN,p.3 Fig.2 / Section II,yes,"Processor-processor case, not processor-memory case"
+published_processor_power,130,W,HAN,p.4 Section III,yes,Per hypothetical processor; power map normalized to TDP
+mfit_chiplet_area,2.25,mm^2,MFIT,V-A.1,yes,
+mfit_3d_chiplet_power,1.2,W,MFIT,Table V,yes,
+active_tiers,2,count,HAN,Section II processor-processor case,yes,"Generic two-tier design; design approved Dec 3, not equivalent to checking source values"
+footprint_side,20.8,mm,HAN,p.3 Fig.2,yes,"Use source processor dimension as simplified active-stack footprint; design approved Dec 3, not equivalent to checking source values"
+full_modeled_power,260,W,HAN,p.4 processor power; 2x130,yes,"Nominal 260 W; +/-20% workload sensitivity separate from H/L redistribution; design approved Dec 3, not equivalent to checking source values"
+channel_count,31,count,HAN,p.3 Section II processor-processor,yes,Embedded interposer below lower active tier; same source footprint; researcher approved assumption 2026-12-03; source verification separate
+channel_width,325,um,HAN,p.3 Section II processor-processor,yes,64-cell grid gives 325 um nominal pitch; verify channel/wall geometry and refine without changing physical widths; researcher approved assumption 2026-12-03; source verification separate
+channel_height,100,um,HAN,p.3 Section II processor-processor,yes,Sensitivity range assumed; researcher approved assumption 2026-12-03; source verification separate
+pump_supply_pressure,20000,Pa,HAN,p.3 Section II processor-processor,yes,"200 mbar=20 kPa; pressure sensitivity assumed, not required pump rating; researcher approved assumption 2026-12-03; source verification separate"
+reference_flow,53.5,mL/min,HAN,p.3 Section II processor-processor,yes,Compare predicted flow; do not impose independently of pressure
+silicon_k,130,W/(m K),HS,example.materials,yes,Range assumed; not measured target material; researcher approved assumption 2026-12-03; source verification separate
+silicon_cv,1630300,J/(m^3 K),HS,example.materials,yes,Range assumed; not needed for steady state but solver input; researcher approved assumption 2026-12-03; source verification separate
+water_k,0.6069,W/(m K),HS,example.materials,yes,Range assumed; researcher approved assumption 2026-12-03; source verification separate
+water_cv,4172638,J/(m^3 K),HS,example.materials,yes,Range assumed; researcher approved assumption 2026-12-03; source verification separate
+water_viscosity,0.000889,Pa s,HS,example.materials,yes,Range assumed; researcher approved assumption 2026-12-03; source verification separate
+channel_htc,19626,W/(m^2 K),NU,Rectangular laminar duct constant-wall-heat-flux polynomial; ht.conv_internal.Nu_laminar_rectangular_Shan_London,yes,"Constant heat flux correlation; uniform HTC approximation; test thermal entrance, flow and single-phase validity; researcher approved assumption 2026-12-03; source verification separate"
+compute_hotspot_limit,100,degC,AMD,Static information MI300X/MI350X slowdown examples,yes,"Generic compute-only engineering threshold, not product specification; 90–100 sensitivity; design approved Dec 3, not equivalent to checking source values"
+coolant_inlet,25,degC,HS,example.config,yes,Same coolant reference for both methods; not measured target; researcher approved assumption 2026-12-03; source verification separate
+active_silicon_thickness,150,um,HS4,"ev6_3D.lcf layers 0,2,4",yes,Use example thickness for generic tier; not measured; researcher approved assumption 2026-12-03; source verification separate
+bonding_thickness,20,um,HS4,"ev6_3D.lcf layers 1,3",yes,Homogeneous effective bond instead of individual TSVs; researcher approved assumption 2026-12-03; source verification separate
+bonding_k,4,W/(m K),HS4,ev6_3D.lcf resistivity 0.25 m K/W,yes,Inverse resistivity; not actual hybrid bond data; researcher approved assumption 2026-12-03; source verification separate
+lid_geometry_material,copper,material,HS,example.config spreader commented k=400,yes,"Copper effective spreader; C2 retains passive layers, suppresses top heat removal; researcher approved assumption 2026-12-03; source verification separate"
+cold_plate_boundary_R,0.05,K/W,BOYD,p.4 graph approx 0.023–0.031 K/W for vendor plate,yes,"Independent scenario for external boundary; different footprint and resistance definition, not direct transfer; verify HotSpot boundary mapping; researcher approved assumption 2026-12-03; source verification separate"
+validation_reference_rise,54.7,K,IBM,p.9 Fig.21 / conclusion; abstract,yes,"Projected realistic pin-fin stack simulation, not measured ground truth; excluded from experimental validation targets."
+bonding_cv,4000000,J/(m^3 K),HS4,"ev6_3D.lcf layers 1,3",yes,Transient property needed as input; steady-state independent; researcher approved assumption 2026-12-03; source verification separate
+spreader_k,400,W/(m K),HS,example.config commented k_spreader,yes,Copper proxy; researcher approved assumption 2026-12-03; source verification separate
+spreader_cv,3550000,J/(m^3 K),HS,example.config commented p_spreader,yes,Copper proxy; researcher approved assumption 2026-12-03; source verification separate
+spreader_thickness,1000,um,HS,example.config t_spreader,yes,Use same 20.8 mm footprint as stack; implement exactly once; researcher approved assumption 2026-12-03; source verification separate
+top_TIM_thickness,20,um,HS,example.config t_interface,yes,Do not double count LCF interface and built-in interface; researcher approved assumption 2026-12-03; source verification separate
+top_TIM_k,4,W/(m K),HS,example.config k_interface,yes,Effective TIM; researcher approved assumption 2026-12-03; source verification separate
+top_TIM_cv,4000000,J/(m^3 K),HS,example.config p_interface,yes,Solver input; researcher approved assumption 2026-12-03; source verification separate
+cold_plate_reference_flow,2,L/min,BOYD,p.4 graph,yes,Context only; not explicit flow solver input; boundary R sweep independent; researcher approved assumption 2026-12-03; source verification separate
+facility_retrofit_context,2000000,USD/MW,STL,May 28 2026 press release,yes,Context only; not chip-package cost; do not multiply by chip watts to claim fabrication cost.
+IBM:footprint_side,10,mm,IBM,p.2 Table 1,yes,
+IBM:active_tiers,3,count,IBM,p.2 Section 2,yes,
+IBM:fluid_cavities,4,count,IBM,p.2 Section 2; p.3 Fig.6,yes,
+IBM:channel_pitch,100,um,IBM,p.2 Table 1,yes,
+IBM:channel_height,101,um,IBM,p.5 Table 2,yes,
+IBM:channel_wall_width,46,um,IBM,p.5 Table 2,yes,
+IBM:channel_width,54,um,IBM,p.2 Table 1; p.5 Table 2,yes,pitch minus measured wall width; ideal periodic cells
+IBM:silicon_slab_thickness,425,um,IBM,p.4 text; p.3 Fig.6,yes,
+IBM:polyimide_nominal_thickness,4,um,IBM,p.3 Section 3; p.7 text,yes,
+IBM:polyimide_bondline_actual_thickness,3.2,um,IBM,p.7 text,yes,local bond line; not entire layer
+IBM:polyimide_k,0.2,W/(m K),IBM,p.7 text,yes,
+IBM:heater_width,2,mm,IBM,p.3 text,yes,
+IBM:heater_length,5,mm,IBM,p.3 text,yes,
+IBM:heater_spacing,0.42,mm,IBM,p.3 text,yes,
+IBM:heater_power,12,W,IBM,p.6 Section 5,yes,
+IBM:inlet_temperature,20,degC,IBM,p.6 Section 5,yes,
+IBM:pressure_drop,100000,Pa,IBM,p.6 Section 5,yes,
+IBM:active_heaters_figure20,4,count,IBM,p.8 Fig.20 and caption,yes,
+IBM:total_applied_power_figure20,48,W,IBM,p.6 Section 5; p.8 Fig.20,yes,4 x 12 W; lead losses discussed p.7
+IBM:channel_porosity,0.54,fraction,IBM,p.5 Table 2,yes,
+IBM:projected_Rconv,18.76,K mm^2/W,IBM,p.5 Table 2,yes,"projected area resistance, not direct wall HTC"
+IBM:projected_Rcond,7.3,K mm^2/W,IBM,p.5 Table 2,yes,
+IBM:lead_wire_loss,3.7,percent,IBM,p.7 text,yes,do not tune to match measured points
+IBM:heater_probe_gap,200,um,IBM,p.7 text,yes,
+IBM:projected_product_peak_rise,54.7,K,IBM,p.9 Fig.21 and conclusion,yes,"not experimental target; pin-fin, 390 W"
+IBM:top_HS1,7.3,K,IBM,p.8 Figure 20 blue filled square (2-port CH),yes,"Approximate reading, not exact tabulated data"
+IBM:top_HS2,9.7,K,IBM,p.8 Figure 20 blue filled square (2-port CH),yes,"Approximate reading, not exact tabulated data"
+IBM:top_HS3,11.6,K,IBM,p.8 Figure 20 blue filled square (2-port CH),yes,"Approximate reading, not exact tabulated data"
+IBM:top_HS4,12.8,K,IBM,p.8 Figure 20 blue filled square (2-port CH),yes,"Approximate reading, not exact tabulated data"

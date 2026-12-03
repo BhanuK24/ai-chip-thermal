@@ -43,4 +43,13 @@ assert {r['sensor_id'] for r in targets}=={f'top_HS{i}' for i in range(1,5)}
 assert all(float(r['reference_rise_K'])>0 for r in targets)
 assert cfg['assumptions_approval']=='2026-12-03'
 print('IBM experimental candidate: 4 graph-derived measured targets; not validated.')
-print('Gate 1 geometry/power: PASS (approved representative design). Assumptions approved; individual source audit OPEN. Gate 2 OPEN.')
+queue=read('phase2_source_verification_queue.csv')
+verified=sum(r['verified_by_researcher']=='yes' for r in queue)
+closed=(len(queue)==64 and verified==64
+        and all(r['verified_by_researcher']=='yes' for r in rows if r['source_id']!='DESIGN')
+        and all(r['verified_by_researcher']=='yes' for r in bench+targets)
+        and cfg.get('researcher_verified_parameter_values') is True)
+print(f'Source audit queue: {verified}/{len(queue)} confirmed by researcher.')
+print('Gate 1 geometry/power: PASS (approved representative design). Assumptions approved; individual source audit '+('CLOSED' if closed else 'OPEN')+'. Gate 2 OPEN.')
+if cfg.get('status')=='phase2_complete_source_audit_closed' and not closed:
+    raise SystemExit('ERROR: audit closure status inconsistent with records.')

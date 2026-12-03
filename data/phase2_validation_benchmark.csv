@@ -1,26 +1,26 @@
 parameter,value,units,source_id,source_location,evidence_type,verified_by_researcher,notes
-footprint_side,10,mm,IBM,p.2 Table 1,published experimental setup,no,
-active_tiers,3,count,IBM,p.2 Section 2,published experimental setup,no,
-fluid_cavities,4,count,IBM,p.2 Section 2; p.3 Fig.6,published experimental setup,no,
-channel_pitch,100,um,IBM,p.2 Table 1,published experimental setup,no,
-channel_height,101,um,IBM,p.5 Table 2,published experimental setup,no,
-channel_wall_width,46,um,IBM,p.5 Table 2,published experimental setup,no,
-channel_width,54,um,IBM,p.2 Table 1; p.5 Table 2,derived,no,pitch minus measured wall width; ideal periodic cells
-silicon_slab_thickness,425,um,IBM,p.4 text; p.3 Fig.6,published experimental setup,no,
-polyimide_nominal_thickness,4,um,IBM,p.3 Section 3; p.7 text,published experimental setup,no,
-polyimide_bondline_actual_thickness,3.2,um,IBM,p.7 text,published experimental observation,no,local bond line; not entire layer
-polyimide_k,0.2,W/(m K),IBM,p.7 text,published experimental setup,no,
-heater_width,2,mm,IBM,p.3 text,published experimental setup,no,
-heater_length,5,mm,IBM,p.3 text,published experimental setup,no,
-heater_spacing,0.42,mm,IBM,p.3 text,published experimental setup,no,
-heater_power,12,W,IBM,p.6 Section 5,published experimental setup,no,
-inlet_temperature,20,degC,IBM,p.6 Section 5,published experimental setup,no,
-pressure_drop,100000,Pa,IBM,p.6 Section 5,published experimental setup,no,
-active_heaters_figure20,4,count,IBM,p.8 Fig.20 and caption,published experimental setup,no,
-total_applied_power_figure20,48,W,IBM,p.6 Section 5; p.8 Fig.20,derived,no,4 x 12 W; lead losses discussed p.7
-channel_porosity,0.54,fraction,IBM,p.5 Table 2,published model input,no,
-projected_Rconv,18.76,K mm^2/W,IBM,p.5 Table 2,published model input,no,"projected area resistance, not direct wall HTC"
-projected_Rcond,7.3,K mm^2/W,IBM,p.5 Table 2,published model input,no,
-lead_wire_loss,3.7,percent,IBM,p.7 text,published estimate,no,do not tune to match measured points
-heater_probe_gap,200,um,IBM,p.7 text,published experimental setup,no,
-projected_product_peak_rise,54.7,K,IBM,p.9 Fig.21 and conclusion,simulation only,no,"not experimental target; pin-fin, 390 W"
+footprint_side,10,mm,IBM,p.2 Table 1,published experimental setup,yes,
+active_tiers,3,count,IBM,p.2 Section 2,published experimental setup,yes,
+fluid_cavities,4,count,IBM,p.2 Section 2; p.3 Fig.6,published experimental setup,yes,
+channel_pitch,100,um,IBM,p.2 Table 1,published experimental setup,yes,
+channel_height,101,um,IBM,p.5 Table 2,published experimental setup,yes,
+channel_wall_width,46,um,IBM,p.5 Table 2,published experimental setup,yes,
+channel_width,54,um,IBM,p.2 Table 1; p.5 Table 2,derived,yes,pitch minus measured wall width; ideal periodic cells
+silicon_slab_thickness,425,um,IBM,p.4 text; p.3 Fig.6,published experimental setup,yes,
+polyimide_nominal_thickness,4,um,IBM,p.3 Section 3; p.7 text,published experimental setup,yes,
+polyimide_bondline_actual_thickness,3.2,um,IBM,p.7 text,published experimental observation,yes,local bond line; not entire layer
+polyimide_k,0.2,W/(m K),IBM,p.7 text,published experimental setup,yes,
+heater_width,2,mm,IBM,p.3 text,published experimental setup,yes,
+heater_length,5,mm,IBM,p.3 text,published experimental setup,yes,
+heater_spacing,0.42,mm,IBM,p.3 text,published experimental setup,yes,
+heater_power,12,W,IBM,p.6 Section 5,published experimental setup,yes,
+inlet_temperature,20,degC,IBM,p.6 Section 5,published experimental setup,yes,
+pressure_drop,100000,Pa,IBM,p.6 Section 5,published experimental setup,yes,
+active_heaters_figure20,4,count,IBM,p.8 Fig.20 and caption,published experimental setup,yes,
+total_applied_power_figure20,48,W,IBM,p.6 Section 5; p.8 Fig.20,derived,yes,4 x 12 W; lead losses discussed p.7
+channel_porosity,0.54,fraction,IBM,p.5 Table 2,published model input,yes,
+projected_Rconv,18.76,K mm^2/W,IBM,p.5 Table 2,published model input,yes,"projected area resistance, not direct wall HTC"
+projected_Rcond,7.3,K mm^2/W,IBM,p.5 Table 2,published model input,yes,
+lead_wire_loss,3.7,percent,IBM,p.7 text,published estimate,yes,do not tune to match measured points
+heater_probe_gap,200,um,IBM,p.7 text,published experimental setup,yes,
+projected_product_peak_rise,54.7,K,IBM,p.9 Fig.21 and conclusion,simulation only,yes,"not experimental target; pin-fin, 390 W"
