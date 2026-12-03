@@ -1,0 +1,9 @@
+block,tier,x_mm,y_mm,width_mm,height_mm,power_W,evidence,researcher_approval
+upper_1,upper,0.1,10.5,10.2,10.2,50,proposed assumption,approved 2026-12-03
+upper_2,upper,10.5,10.5,10.2,10.2,15,proposed assumption,approved 2026-12-03
+upper_3,upper,0.1,0.1,10.2,10.2,50,proposed assumption,approved 2026-12-03
+upper_4,upper,10.5,0.1,10.2,10.2,15,proposed assumption,approved 2026-12-03
+lower_1,lower,0.1,10.5,10.2,10.2,50,proposed assumption,approved 2026-12-03
+lower_2,lower,10.5,10.5,10.2,10.2,15,proposed assumption,approved 2026-12-03
+lower_3,lower,0.1,0.1,10.2,10.2,50,proposed assumption,approved 2026-12-03
+lower_4,lower,10.5,0.1,10.2,10.2,15,proposed assumption,approved 2026-12-03

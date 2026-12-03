@@ -1,0 +1,5 @@
+benchmark_id,sensor_id,reference_rise_K,reference_inlet_C,reading_uncertainty_K,source_location,method,verified_by_researcher,metric
+IBM_2PORT_CH_FIG20,top_HS1,7.3,20,0.2,p.8 Figure 20 blue filled square (2-port CH),approximate visual graph digitization,no,RTD sensor-line-average junction rise
+IBM_2PORT_CH_FIG20,top_HS2,9.7,20,0.2,p.8 Figure 20 blue filled square (2-port CH),approximate visual graph digitization,no,RTD sensor-line-average junction rise
+IBM_2PORT_CH_FIG20,top_HS3,11.6,20,0.2,p.8 Figure 20 blue filled square (2-port CH),approximate visual graph digitization,no,RTD sensor-line-average junction rise
+IBM_2PORT_CH_FIG20,top_HS4,12.8,20,0.2,p.8 Figure 20 blue filled square (2-port CH),approximate visual graph digitization,no,RTD sensor-line-average junction rise
