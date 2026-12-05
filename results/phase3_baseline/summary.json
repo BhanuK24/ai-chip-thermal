@@ -1,0 +1,119 @@
+{
+  "case": "C1-P1-T1",
+  "selected_grid": 64,
+  "hand_rise_K": 21.205,
+  "temperature_limit_C": 100,
+  "hotspot_sha256": "37b2a3bc8dc524625392a48e64a7e8a9eabf998d1c35a6dc383a83ae2287a4aa",
+  "gate2": "open: independent validation pending",
+  "checks": {
+    "above_coolant": true,
+    "hand_estimate_factor_two": true,
+    "grid_convergence": true,
+    "zero_power_at_coolant": true,
+    "linear_power_rise": true,
+    "P1_y_mirror_symmetry": true,
+    "thicker_top_TIM_raises_peak": true,
+    "hot_tier_farther_from_C1_raises_peak": true
+  },
+  "runs": [
+    {
+      "run": "C1-P1-T1-64",
+      "grid": 64,
+      "power_W": 260,
+      "peak_C": 61.05,
+      "rise_K": 36.05,
+      "peak_tier": "lower",
+      "peak_row": 40,
+      "peak_col": 12,
+      "peak_x_mm": 4.0625,
+      "peak_y_mm": 7.6375,
+      "relative_rise_vs_finest_pct": 0.30607
+    },
+    {
+      "run": "C1-P1-T1-128",
+      "grid": 128,
+      "power_W": 260,
+      "peak_C": 60.95,
+      "rise_K": 35.95,
+      "peak_tier": "lower",
+      "peak_row": 81,
+      "peak_col": 25,
+      "peak_x_mm": 4.14375,
+      "peak_y_mm": 7.55625,
+      "relative_rise_vs_finest_pct": 0.02782
+    },
+    {
+      "run": "C1-P1-T1-256",
+      "grid": 256,
+      "power_W": 260,
+      "peak_C": 60.94,
+      "rise_K": 35.94,
+      "peak_tier": "lower",
+      "peak_row": 158,
+      "peak_col": 50,
+      "peak_x_mm": 4.103125,
+      "peak_y_mm": 7.921875,
+      "relative_rise_vs_finest_pct": 0.0
+    },
+    {
+      "run": "zero-power",
+      "grid": 64,
+      "power_W": 0,
+      "peak_C": 25.0,
+      "rise_K": 0.0,
+      "peak_tier": "upper",
+      "peak_row": 63,
+      "peak_col": 63,
+      "peak_x_mm": 20.6375,
+      "peak_y_mm": 0.1625
+    },
+    {
+      "run": "double-power",
+      "grid": 64,
+      "power_W": 520,
+      "peak_C": 97.11,
+      "rise_K": 72.11,
+      "peak_tier": "lower",
+      "peak_row": 40,
+      "peak_col": 11,
+      "peak_x_mm": 3.7375,
+      "peak_y_mm": 7.6375
+    },
+    {
+      "run": "double-top-tim",
+      "grid": 64,
+      "power_W": 260,
+      "peak_C": 65.65,
+      "rise_K": 40.65,
+      "peak_tier": "lower",
+      "peak_row": 41,
+      "peak_col": 11,
+      "peak_x_mm": 3.7375,
+      "peak_y_mm": 7.3125
+    },
+    {
+      "run": "hot-tier-near",
+      "grid": 64,
+      "power_W": 260,
+      "peak_C": 50.56,
+      "rise_K": 25.56,
+      "peak_tier": "lower",
+      "peak_row": 48,
+      "peak_col": 47,
+      "peak_x_mm": 15.4375,
+      "peak_y_mm": 5.0375
+    },
+    {
+      "run": "hot-tier-far",
+      "grid": 64,
+      "power_W": 260,
+      "peak_C": 52.62,
+      "rise_K": 27.62,
+      "peak_tier": "lower",
+      "peak_row": 49,
+      "peak_col": 47,
+      "peak_x_mm": 15.4375,
+      "peak_y_mm": 4.7125
+    }
+  ]
+}
