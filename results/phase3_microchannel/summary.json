@@ -1,0 +1,84 @@
+{
+  "model": "C2 native microchannel",
+  "grid": 64,
+  "cases": [
+    {
+      "run": "nominal",
+      "placement": "P1",
+      "power_W": 260,
+      "pressure_Pa": 20000.0,
+      "peak_C": 123.4,
+      "peak_tier": "lower",
+      "flow_mL_min": 44.620796026870266,
+      "fluid_inlet_cell_C": 26.240967741935513,
+      "fluid_outlet_cell_C": 108.78419354838711,
+      "estimated_advective_heat_W": 259.9913301854081,
+      "energy_error_pct": 0.003334544073801191,
+      "temperature_gate_pass": false
+    },
+    {
+      "run": "zero",
+      "placement": "P1",
+      "power_W": 0,
+      "pressure_Pa": 20000.0,
+      "peak_C": 25.0,
+      "peak_tier": "upper",
+      "flow_mL_min": 44.620796026870266,
+      "fluid_inlet_cell_C": 25.0,
+      "fluid_outlet_cell_C": 25.0,
+      "estimated_advective_heat_W": 0.0,
+      "energy_error_pct": null,
+      "temperature_gate_pass": true
+    },
+    {
+      "run": "half",
+      "placement": "P1",
+      "power_W": 130.0,
+      "pressure_Pa": 20000.0,
+      "peak_C": 74.2,
+      "peak_tier": "lower",
+      "flow_mL_min": 44.620796026870266,
+      "fluid_inlet_cell_C": 25.62032258064518,
+      "fluid_outlet_cell_C": 66.89225806451616,
+      "estimated_advective_heat_W": 129.9961655938576,
+      "energy_error_pct": 0.0029495431864636256,
+      "temperature_gate_pass": true
+    },
+    {
+      "run": "double_pressure",
+      "placement": "P1",
+      "power_W": 260,
+      "pressure_Pa": 40000.0,
+      "peak_C": 89.83,
+      "peak_tier": "upper",
+      "flow_mL_min": 89.24159205374053,
+      "fluid_inlet_cell_C": 25.36612903225808,
+      "fluid_outlet_cell_C": 66.89322580645162,
+      "estimated_advective_heat_W": 259.9983372015568,
+      "energy_error_pct": 0.0006395378627661768,
+      "temperature_gate_pass": true
+    },
+    {
+      "run": "near",
+      "placement": "P3",
+      "power_W": 260,
+      "pressure_Pa": 20000.0,
+      "peak_C": 119.08,
+      "peak_tier": "lower",
+      "flow_mL_min": 44.620796026870266,
+      "fluid_inlet_cell_C": 26.47096774193551,
+      "fluid_outlet_cell_C": 108.78483870967744,
+      "estimated_advective_heat_W": 259.9933321900221,
+      "energy_error_pct": 0.002564542299191649,
+      "temperature_gate_pass": false
+    }
+  ],
+  "numerical_checks": {
+    "zero_power_at_coolant": true,
+    "linear_power_rise": true,
+    "increased_pressure_reduces_peak": true,
+    "coolant_warms_along_flow": true,
+    "energy_balance_within_1pct": true
+  },
+  "gate2": "open: independent validation pending"
+}
