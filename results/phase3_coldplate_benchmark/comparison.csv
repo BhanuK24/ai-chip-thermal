@@ -1,0 +1,9 @@
+split,skx_W,fpga_W,sensor,measured_C,predicted_C,rise_error_pct,passes
+calibration,50,90,B,32.0,32.07,2.33,True
+calibration,50,90,D,36.4,36.33,0.95,True
+holdout,100,90,B,34.6,34.68,1.43,True
+holdout,100,90,D,37.5,36.57,10.94,False
+holdout,150,90,B,36.9,37.29,4.94,True
+holdout,150,90,D,38.8,36.81,20.31,False
+holdout,210,90,B,40.1,40.42,2.88,True
+holdout,210,90,D,40.0,37.09,26.45,False
