@@ -1,0 +1,21 @@
+{
+  "physical_scenarios": 11,
+  "physical_result_rows": 198,
+  "decision_sensitivity_tests": 7128,
+  "individual_case_rankings": 128304,
+  "nominal_feasible_cases": 12,
+  "nominal_pareto_cases": [
+    "C1-P3-T1",
+    "C1-P3-T2",
+    "C1-P3-T3"
+  ],
+  "unique_winner_tests": 1734,
+  "tied_winner_tests": 5394,
+  "cooling_family_robustness": {
+    "C1_only": 7128,
+    "C2_only": 0,
+    "mixed": 0
+  },
+  "always_first_including_ties": [],
+  "interpretation": "Directional simulation study. Frequencies are proportions of tested assumptions, not statistical probabilities."
+}

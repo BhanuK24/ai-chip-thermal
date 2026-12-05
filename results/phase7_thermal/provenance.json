@@ -1,0 +1,96 @@
+{
+  "scenarios": {
+    "S00_nominal": {},
+    "S01_coldplate_low_R": {
+      "R": 0.025
+    },
+    "S02_coldplate_high_R": {
+      "R": 0.1
+    },
+    "S03_pressure_30kPa": {
+      "pressure": 30000
+    },
+    "S04_pressure_40kPa": {
+      "pressure": 40000
+    },
+    "S05_low_htc": {
+      "htc": 10000
+    },
+    "S06_high_htc": {
+      "htc": 30000
+    },
+    "S07_coolant_35C": {
+      "temperature": 35
+    },
+    "S08_coolant_45C": {
+      "temperature": 45
+    },
+    "S09_reverse_flow": {
+      "reverse": true
+    },
+    "S10_limit_90C": {
+      "limit": 90
+    }
+  },
+  "hotspot_sha256": "37b2a3bc8dc524625392a48e64a7e8a9eabf998d1c35a6dc383a83ae2287a4aa",
+  "phase4_results_sha256": "479f0b6edd435d024297e9cd488125b9d04a9ff649debe4b16a15debafe5e833",
+  "config": {
+    "status": "phase2_complete_source_audit_closed",
+    "architecture_approval": "2026-12-03",
+    "footprint_mm": 20.8,
+    "total_power_W": 260,
+    "temperature_limit_C": 100,
+    "temperature_sensitivity_C": [
+      90,
+      100
+    ],
+    "fixed_power_cap_total_fraction": 0.8,
+    "performance_exponent": 2,
+    "performance_exponent_sensitivity": [
+      1,
+      2,
+      3
+    ],
+    "cooling": [
+      "C1",
+      "C2"
+    ],
+    "placements": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "throttling": [
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "grid_cells_per_side_candidate": 64,
+    "grid_refinement_candidates": [
+      64,
+      128,
+      256
+    ],
+    "secondary_path": false,
+    "validation_error_on_rise_percent": 10,
+    "researcher_verified_parameter_values": true,
+    "benchmark_status": "IBM Figure 20 candidate measured target selected; reconstruction and scientific validation pending",
+    "assumptions_approval": "2026-12-03",
+    "gate1_geometry_power": "pass",
+    "gate2": "open",
+    "fixed_power_fraction": 0.2,
+    "t3_minimum_total_power_fraction": 0.4,
+    "t3_search_tolerance": 0.005,
+    "cost_scenarios": [
+      1.2,
+      1.5,
+      2.5
+    ],
+    "source_audit_date": "2026-12-03",
+    "source_audit_records_verified": 64,
+    "source_audit_records_total": 64,
+    "source_audit_scope": "Source values, antecedents and derivations confirmed; design-only assumptions not published; optional CP source excluded"
+  },
+  "validation_status": "directional fallback",
+  "sensitivity_type": "one parameter at a time"
+}

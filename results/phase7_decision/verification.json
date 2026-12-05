@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "physical_result_rows": 198,
+  "physical_scenarios": 11,
+  "decision_tests": 7128,
+  "individual_rankings": 128304,
+  "excel_checks_passed": 10,
+  "excel_checks": [
+    {
+      "sheet": "Operator Check",
+      "case": "C1-P1-T1",
+      "score": 0,
+      "rank": 3,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Operator Check",
+      "case": "C1-P2-T1",
+      "score": 0.3333333333333333,
+      "rank": 1,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Operator Check",
+      "case": "C1-P3-T1",
+      "score": 0.3333333333333333,
+      "rank": 1,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Operator Check",
+      "case": "C1-P3-T2",
+      "score": -0.16666666666666669,
+      "rank": 4,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Operator Check",
+      "case": "C2-P3-T3",
+      "score": -0.9999999999999999,
+      "rank": 5,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Community Check",
+      "case": "C1-P1-T1",
+      "score": 0,
+      "rank": 4,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Community Check",
+      "case": "C1-P2-T1",
+      "score": 0.5,
+      "rank": 1,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Community Check",
+      "case": "C1-P3-T1",
+      "score": 0.5,
+      "rank": 1,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Community Check",
+      "case": "C1-P3-T2",
+      "score": 0.5,
+      "rank": 1,
+      "status": "PASS"
+    },
+    {
+      "sheet": "Community Check",
+      "case": "C2-P3-T3",
+      "score": -1,
+      "rank": 5,
+      "status": "PASS"
+    }
+  ],
+  "figure_pairs_present": 6,
+  "figure_review": "AI visual review of researcher-supplied images",
+  "gate3": "Proceed with conditional recommendation",
+  "gate2_limitation": "Experimental validation incomplete"
+}

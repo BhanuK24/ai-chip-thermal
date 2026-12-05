@@ -1,0 +1,4 @@
+scenario,case,policy,limit_C,gate_pass,margin_C,cooling,placement,power_scale,power_W,peak_C,peak_tier,peak_grid_index,performance_pct,relative_cost,fluid_max_C,coolant_screen,flow_mL_min,energy_error_pct,reverse_flow,raw_run
+S00_nominal,C1-P3-T1,T1,100,True,49.44,C1,P3,1.0,260.0,50.56,lower,3119,100.0,1.0,,,,,False,raw/C1-P3-d7c56675c167-s1.00000000
+S00_nominal,C1-P3-T2,T2,100,True,54.55,C1,P3,0.8,208.0,45.45,lower,3055,86.60254037844388,1.0,,,,,False,raw/C1-P3-d7c56675c167-s0.80000000
+S00_nominal,C1-P3-T3,T3,100,True,49.44,C1,P3,1.0,260.0,50.56,lower,3119,100.0,1.0,,,,,False,raw/C1-P3-d7c56675c167-s1.00000000

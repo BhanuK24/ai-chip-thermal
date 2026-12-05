@@ -1,0 +1,21 @@
+{
+  "scenarios": 11,
+  "result_rows": 198,
+  "unique_hotspot_runs": 248,
+  "nominal_regression": "PASS",
+  "energy_balance_checks": "PASS",
+  "scenario_gate_counts": {
+    "S00_nominal": 12,
+    "S01_coldplate_low_R": 12,
+    "S02_coldplate_high_R": 12,
+    "S03_pressure_30kPa": 17,
+    "S04_pressure_40kPa": 18,
+    "S05_low_htc": 12,
+    "S06_high_htc": 15,
+    "S07_coolant_35C": 12,
+    "S08_coolant_45C": 12,
+    "S09_reverse_flow": 13,
+    "S10_limit_90C": 12
+  },
+  "validation_status": "Directional models; numerical checks do not establish experimental validation."
+}
