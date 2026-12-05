@@ -1,0 +1,17 @@
+{
+  "total_cases": 18,
+  "temperature_gate_passed": 12,
+  "temperature_gate_failed": 6,
+  "fixed_operating_points_passing_90C": 9,
+  "performance_sensitivity_rows": 54,
+  "cost_sensitivity_rows": 54,
+  "nominal_microchannel_hydraulic_W": 0.014873598675623422,
+  "actual_cooling_energy_comparison": "Unavailable",
+  "experimental_validation": "Gate 2 not passed; directional fallback",
+  "spreadsheet_review": "Passed",
+  "spreadsheet_checks_passed": 18,
+  "spreadsheet_checks_failed": 0,
+  "maximum_performance_difference_pct": 1.4210854715202004e-14,
+  "maximum_margin_difference_C": 7.105427357601002e-15,
+  "spreadsheet_review_date": "2026-12-05"
+}
