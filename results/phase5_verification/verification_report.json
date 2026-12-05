@@ -1,0 +1,628 @@
+{
+  "total_cases": 18,
+  "checks_passed": 149,
+  "checks_failed": 0,
+  "reproduction_seed": 397,
+  "reproductions": [
+    {
+      "case": "C1-P1-T2",
+      "original_peak_C": 53.84,
+      "reproduced_peak_C": 53.84,
+      "difference_C": 0.0,
+      "grid_identical": true
+    },
+    {
+      "case": "C2-P1-T1",
+      "original_peak_C": 123.4,
+      "reproduced_peak_C": 123.4,
+      "difference_C": 0.0,
+      "grid_identical": true
+    },
+    {
+      "case": "C2-P2-T3",
+      "original_peak_C": 99.8,
+      "reproduced_peak_C": 99.8,
+      "difference_C": 0.0,
+      "grid_identical": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "Exactly 18 result rows",
+      "passed": true
+    },
+    {
+      "check": "All expected case IDs present",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T1: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T1: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T1: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T1: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T1: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T1: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T1: full-power policy",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: fixed-cap policy",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: feasible adaptive point exists",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T3: highest tested feasible power",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T1: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T1: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T1: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T1: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T1: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T1: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T1: full-power policy",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T2: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T2: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T2: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T2: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T2: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T2: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T2: fixed-cap policy",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: feasible adaptive point exists",
+      "passed": true
+    },
+    {
+      "check": "C1-P2-T3: highest tested feasible power",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T1: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T1: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T1: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T1: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T1: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T1: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T1: full-power policy",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T2: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T2: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T2: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T2: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T2: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T2: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T2: fixed-cap policy",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: feasible adaptive point exists",
+      "passed": true
+    },
+    {
+      "check": "C1-P3-T3: highest tested feasible power",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: full-power policy",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T2: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T2: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T2: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T2: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T2: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T2: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T2: fixed-cap policy",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: feasible adaptive point exists",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: highest tested feasible power",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T3: adaptive search tolerance",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T1: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T1: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T1: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T1: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T1: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T1: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T1: full-power policy",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T2: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T2: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T2: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T2: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T2: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T2: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T2: fixed-cap policy",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: feasible adaptive point exists",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: highest tested feasible power",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: adaptive search tolerance",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T1: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T1: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T1: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T1: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T1: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T1: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T1: full-power policy",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T2: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T2: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T2: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T2: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T2: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T2: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T2: fixed-cap policy",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: independent peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: raw power trace",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: approved power scaling",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: performance estimate",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: thermal margin",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: temperature gate",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: feasible adaptive point exists",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: highest tested feasible power",
+      "passed": true
+    },
+    {
+      "check": "C2-P3-T3: adaptive search tolerance",
+      "passed": true
+    },
+    {
+      "check": "C1-P1: monotonic thermal trend",
+      "passed": true
+    },
+    {
+      "check": "C1-P2: monotonic thermal trend",
+      "passed": true
+    },
+    {
+      "check": "C1-P3: monotonic thermal trend",
+      "passed": true
+    },
+    {
+      "check": "C2-P1: monotonic thermal trend",
+      "passed": true
+    },
+    {
+      "check": "C2-P2: monotonic thermal trend",
+      "passed": true
+    },
+    {
+      "check": "C2-P3: monotonic thermal trend",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: reproduced peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C1-P1-T2: identical raw thermal grid",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: reproduced peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P1-T1: identical raw thermal grid",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: reproduced peak temperature",
+      "passed": true
+    },
+    {
+      "check": "C2-P2-T3: identical raw thermal grid",
+      "passed": true
+    }
+  ],
+  "validation_status": "Numerical verification only. Gate 2 experimental validation not passed; directional analysis fallback remains in effect."
+}
