@@ -34,3 +34,22 @@ Run each bundled example from its original directory (`examples/example1`, `exam
 ## Method and status
 
 Proposed: HotSpot detailed 3D grid, effective cold-plate boundary and native microchannel layer; steady-state active-layer maxima and external power control. 3D-ICE is a fallback. No physical validation or final accelerator parameters established yet. See decision log and completion report. Review upstream license for copied examples; retain the upstream license in `runs/HotSpot_LICENSE`.
+
+## Part 1 completion
+
+Part 1 research is complete under the documented
+directional validation fallback.
+
+Final research documentation:
+
+- [Completion report](docs/Part1_Completion_Report.md)
+- [Final recommendation](docs/phase9_final_recommendation.md)
+- [Research commitment audit](docs/phase9_commitment_audit.md)
+- [Master research summary](docs/phase9_master_research_summary.md)
+- [Researcher approval](docs/phase9_researcher_approval.md)
+- [Final audit](results/phase9_final/final_audit.json)
+
+The original experimental validation target was
+not fully achieved. Results should be interpreted
+as directional engineering comparisons.
+

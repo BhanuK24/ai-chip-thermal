@@ -1,0 +1,7 @@
+case,cooling,placement,policy,power_scale,power_W,peak_C,peak_tier,peak_x_mm,peak_y_mm,gate_pass,margin_C,performance_pct,relative_cost,fluid_max_C,coolant_screen,raw_run
+C1-P1-T1,C1,P1,T1,1.0,260.0,61.05,lower,4.0625,7.6375,True,38.95,100.0,1.0,,,C1-P1-s1.00000000
+C1-P2-T1,C1,P2,T1,1.0,260.0,52.58,lower,5.6875,4.7125,True,47.42,100.0,1.0,,,C1-P2-s1.00000000
+C1-P3-T1,C1,P3,T1,1.0,260.0,50.56,lower,15.4375,5.0375000000000005,True,49.44,100.0,1.0,,,C1-P3-s1.00000000
+C1-P3-T2,C1,P3,T2,0.8,208.0,45.45,lower,15.4375,5.3625,True,54.55,86.60254037844388,1.0,,,C1-P3-s0.80000000
+C1-P3-T3,C1,P3,T3,1.0,260.0,50.56,lower,15.4375,5.0375000000000005,True,49.44,100.0,1.0,,,C1-P3-s1.00000000
+C2-P3-T3,C2,P3,T3,0.79375,206.375,99.68,lower,2.1125000000000003,7.9625,True,0.32,86.15030470056388,1.5,92.03,below_100C_pressure_unverified,C2-P3-s0.79375000
