@@ -1,0 +1,8 @@
+stakeholder,priorities,research_relevance,limitation
+Chip designers,Performance; temperature; layout,P3 improves nominal thermal behavior,Timing and routing not modeled
+Manufacturers,Yield; integration; manufacturing cost,External cold-plate approach may simplify integration,Fabrication yield and cost not measured
+Data center operators,Uptime; throughput; operating cost,C1 supports full rated power in tested scenarios,Facility cooling energy and downtime unmeasured
+AI service users,Performance; reliability; affordability,Thermal headroom may support stable operation,Actual workload throughput not measured
+Local communities,Water; electricity; environmental effects,Resource efficiency motivates thermal research,Local resource consumption not modeled
+Utilities and regulators,Infrastructure; public welfare; transparency,Use verified system-level resource metrics,No utility or regulatory analysis performed
+Maintenance personnel,Safety; accessibility; repairability,Architecture may affect cooling-system maintenance,Serviceability and leakage rates unmeasured

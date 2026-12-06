@@ -1,0 +1,55 @@
+case,power_W,peak_C,temperature_gate_pass,performance_exponent,estimated_performance_pct,relative_chip_energy_per_work,estimated_chip_energy_saving_pct,interpretation
+C1-P1-T1,260.0,61.05,True,1,100.0,1.0,0.0,conditional chip-level proxy
+C1-P1-T1,260.0,61.05,True,2,100.0,1.0,0.0,conditional chip-level proxy
+C1-P1-T1,260.0,61.05,True,3,100.0,1.0,0.0,conditional chip-level proxy
+C1-P1-T2,208.0,53.84,True,1,75.00000000000001,1.0666666666666667,-6.666666666666665,conditional chip-level proxy
+C1-P1-T2,208.0,53.84,True,2,86.60254037844388,0.9237604307034012,7.623956929659881,conditional chip-level proxy
+C1-P1-T2,208.0,53.84,True,3,90.85602964160698,0.8805139330385672,11.948606696143283,conditional chip-level proxy
+C1-P1-T3,260.0,61.05,True,1,100.0,1.0,0.0,conditional chip-level proxy
+C1-P1-T3,260.0,61.05,True,2,100.0,1.0,0.0,conditional chip-level proxy
+C1-P1-T3,260.0,61.05,True,3,100.0,1.0,0.0,conditional chip-level proxy
+C1-P2-T1,260.0,52.58,True,1,100.0,1.0,0.0,conditional chip-level proxy
+C1-P2-T1,260.0,52.58,True,2,100.0,1.0,0.0,conditional chip-level proxy
+C1-P2-T1,260.0,52.58,True,3,100.0,1.0,0.0,conditional chip-level proxy
+C1-P2-T2,208.0,47.07,True,1,75.00000000000001,1.0666666666666667,-6.666666666666665,conditional chip-level proxy
+C1-P2-T2,208.0,47.07,True,2,86.60254037844388,0.9237604307034012,7.623956929659881,conditional chip-level proxy
+C1-P2-T2,208.0,47.07,True,3,90.85602964160698,0.8805139330385672,11.948606696143283,conditional chip-level proxy
+C1-P2-T3,260.0,52.58,True,1,100.0,1.0,0.0,conditional chip-level proxy
+C1-P2-T3,260.0,52.58,True,2,100.0,1.0,0.0,conditional chip-level proxy
+C1-P2-T3,260.0,52.58,True,3,100.0,1.0,0.0,conditional chip-level proxy
+C1-P3-T1,260.0,50.56,True,1,100.0,1.0,0.0,conditional chip-level proxy
+C1-P3-T1,260.0,50.56,True,2,100.0,1.0,0.0,conditional chip-level proxy
+C1-P3-T1,260.0,50.56,True,3,100.0,1.0,0.0,conditional chip-level proxy
+C1-P3-T2,208.0,45.45,True,1,75.00000000000001,1.0666666666666667,-6.666666666666665,conditional chip-level proxy
+C1-P3-T2,208.0,45.45,True,2,86.60254037844388,0.9237604307034012,7.623956929659881,conditional chip-level proxy
+C1-P3-T2,208.0,45.45,True,3,90.85602964160698,0.8805139330385672,11.948606696143283,conditional chip-level proxy
+C1-P3-T3,260.0,50.56,True,1,100.0,1.0,0.0,conditional chip-level proxy
+C1-P3-T3,260.0,50.56,True,2,100.0,1.0,0.0,conditional chip-level proxy
+C1-P3-T3,260.0,50.56,True,3,100.0,1.0,0.0,conditional chip-level proxy
+C2-P1-T1,260.0,123.4,False,1,100.0,,,excluded: numerical temperature gate failed
+C2-P1-T1,260.0,123.4,False,2,100.0,,,excluded: numerical temperature gate failed
+C2-P1-T1,260.0,123.4,False,3,100.0,,,excluded: numerical temperature gate failed
+C2-P1-T2,208.0,103.72,False,1,75.00000000000001,,,excluded: numerical temperature gate failed
+C2-P1-T2,208.0,103.72,False,2,86.60254037844388,,,excluded: numerical temperature gate failed
+C2-P1-T2,208.0,103.72,False,3,90.85602964160698,,,excluded: numerical temperature gate failed
+C2-P1-T3,197.84374999999994,99.88,True,1,70.11718749999997,1.0852367688022284,-8.52367688022284,conditional chip-level proxy
+C2-P1-T3,197.84374999999994,99.88,True,2,83.73600629358913,0.9087339290245773,9.126607097542273,conditional chip-level proxy
+C2-P1-T3,197.84374999999994,99.88,True,3,88.839920764657,0.8565265406030417,14.347345939695833,conditional chip-level proxy
+C2-P2-T1,260.0,119.79,False,1,100.0,,,excluded: numerical temperature gate failed
+C2-P2-T1,260.0,119.79,False,2,100.0,,,excluded: numerical temperature gate failed
+C2-P2-T1,260.0,119.79,False,3,100.0,,,excluded: numerical temperature gate failed
+C2-P2-T2,208.0,100.83,False,1,75.00000000000001,,,excluded: numerical temperature gate failed
+C2-P2-T2,208.0,100.83,False,2,86.60254037844388,,,excluded: numerical temperature gate failed
+C2-P2-T2,208.0,100.83,False,3,90.85602964160698,,,excluded: numerical temperature gate failed
+C2-P2-T3,205.15625,99.8,True,1,73.6328125,1.0716180371352786,-7.161803713527859,conditional chip-level proxy
+C2-P2-T3,205.15625,99.8,True,2,85.80956386091239,0.9195507639206525,8.04492360793475,conditional chip-level proxy
+C2-P2-T3,205.15625,99.8,True,3,90.30056404879076,0.8738179083506695,12.618209164933047,conditional chip-level proxy
+C2-P3-T1,260.0,119.08,False,1,100.0,,,excluded: numerical temperature gate failed
+C2-P3-T1,260.0,119.08,False,2,100.0,,,excluded: numerical temperature gate failed
+C2-P3-T1,260.0,119.08,False,3,100.0,,,excluded: numerical temperature gate failed
+C2-P3-T2,208.0,100.26,False,1,75.00000000000001,,,excluded: numerical temperature gate failed
+C2-P3-T2,208.0,100.26,False,2,86.60254037844388,,,excluded: numerical temperature gate failed
+C2-P3-T2,208.0,100.26,False,3,90.85602964160698,,,excluded: numerical temperature gate failed
+C2-P3-T3,206.375,99.68,True,1,74.21875,1.0694736842105264,-6.947368421052635,conditional chip-level proxy
+C2-P3-T3,206.375,99.68,True,2,86.15030470056388,0.9213548376397148,7.864516236028518,conditional chip-level proxy
+C2-P3-T3,206.375,99.68,True,3,90.53945554302176,0.8766896103354991,12.331038966450091,conditional chip-level proxy

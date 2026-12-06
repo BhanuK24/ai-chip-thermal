@@ -1,0 +1,24 @@
+{
+  "phase": 8,
+  "date": "2026-12-05",
+  "nominal_cases": 18,
+  "energy_sensitivity_rows": 54,
+  "performance_exponents": [
+    1,
+    2,
+    3
+  ],
+  "source_count": 5,
+  "stakeholder_count": 7,
+  "reference_case": "C1-P3-T1",
+  "alternative_case": "C1-P3-T2",
+  "nominal_energy_per_work": 0.9237604307034012,
+  "nominal_energy_saving_pct": 7.623956929659881,
+  "researcher_source_review": "completed",
+  "physical_scope": "chip/package only",
+  "environmental_claims": "qualitative",
+  "gate2_limitation": "experimental validation incomplete",
+  "researcher_source_review_date": "2026-12-05",
+  "sources_reviewed": 5,
+  "analysis_status": "complete"
+}
